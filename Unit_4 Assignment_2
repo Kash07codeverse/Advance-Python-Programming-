@@ -1,0 +1,24 @@
+import numpy as np
+import pandas as pd
+
+# Create course names and fees
+courses = ["Python", "Java", "Data Science", "AI", "Cyber Security"]
+fees = np.array([15000, 25000, 35000, 40000, 30000])
+
+# Calculate fee statistics
+print("Average Fee:", np.mean(fees))
+print("Maximum Fee:", np.max(fees))
+print("Minimum Fee:", np.min(fees))
+
+# Create DataFrame
+df = pd.DataFrame({
+    "Course": courses,
+    "Fee": fees
+})
+
+print("\nCourse Fee Details:")
+print(df)
+
+# Display courses with fee greater than 25000
+print("\nCourses with fees above 25000:")
+print(df[df["Fee"] > 25000])
